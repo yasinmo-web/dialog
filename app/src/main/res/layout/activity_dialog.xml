@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <Button
+        android:id="@+id/btnShowAlertDialog"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Show Alert Dialog"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/btnShowProgressDialog"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Show Progress Dialog"
+        app:layout_constraintTop_toBottomOf="@id/btnShowAlertDialog"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="10dp" />
+
+    <Button
+        android:id="@+id/btnShowDatePicker"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Show Date Picker Dialog"
+        app:layout_constraintTop_toBottomOf="@id/btnShowProgressDialog"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="10dp" />
+
+    <Button
+        android:id="@+id/btnShowTimePicker"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Show Time Picker Dialog"
+        app:layout_constraintTop_toBottomOf="@id/btnShowDatePicker"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="10dp" />
+
+    <Button
+        android:id="@+id/btnShowSnackbar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Show Snackbar"
+        app:layout_constraintTop_toBottomOf="@id/btnShowTimePicker"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="10dp" />
+
+    <Button
+        android:id="@+id/btnShowCustomDialog"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Show Custom Dialog"
+        app:layout_constraintTop_toBottomOf="@id/btnShowSnackbar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="10dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
